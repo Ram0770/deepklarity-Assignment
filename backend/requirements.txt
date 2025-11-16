@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+SQLAlchemy
+beautifulsoup4
+requests
+python-dotenv
+pydantic
+langchain-core
+langchain-community
+langchain-google-genai

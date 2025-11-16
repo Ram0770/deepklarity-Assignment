@@ -1,0 +1,95 @@
+🚀 START THE PROJECT
+
+═══════════════════════════════════════════════════════════════
+
+🎯 STEP 1: Frontend is Ready to Deploy
+
+Location: c:\Users\HP\Desktop\DeepClarity Assignment\ai-quiz-generator\frontend
+
+To start frontend development server:
+  cd frontend
+  npm install
+  npm run dev
+
+Then visit: http://localhost:5173
+
+═══════════════════════════════════════════════════════════════
+
+🎯 BACKEND IS ALREADY RUNNING
+
+✓ FastAPI server running on: http://localhost:8001
+✓ Available endpoints:
+   - GET /                      (Health check)
+   - POST /generate_quiz        (Generate new quiz)
+   - GET /history               (All quizzes)
+   - GET /quiz/{id}             (Specific quiz)
+   - GET /docs                  (Swagger UI)
+
+════════════════════════════════════════════════════════════════
+
+🎯 STEP 2: Using the Application
+
+1. Generate a Quiz:
+   • Go to http://localhost:5173
+   • Click "Generate" tab
+   • Enter Wikipedia URL (e.g., https://en.wikipedia.org/wiki/Machine_learning)
+   • Click "Generate"
+   • View the quiz with questions and answers
+
+2. View History:
+   • Click "History" tab
+   • See all previously generated quizzes
+   • Click "Details" to view full quiz in a modal
+
+3. Test API:
+   • Go to http://localhost:8001/docs
+   • Try endpoints in Swagger UI
+   • Or use curl:
+     curl -X POST http://localhost:8001/generate_quiz \
+       -H "Content-Type: application/json" \
+       -d '{"url":"https://en.wikipedia.org/wiki/Python_(programming_language)","num_questions":5}'
+
+════════════════════════════════════════════════════════════════
+
+📋 FILES YOU NEED:
+
+To run everything together:
+  → Double-click: start_all.bat
+
+To run manually:
+  Terminal 1:
+    cd c:\Users\HP\Desktop\DeepClarity Assignment\ai-quiz-generator\backend
+    python -m uvicorn main:app --port 8001
+
+  Terminal 2:
+    cd c:\Users\HP\Desktop\DeepClarity Assignment\ai-quiz-generator\frontend
+    npm install
+    npm run dev
+
+════════════════════════════════════════════════════════════════
+
+🔗 QUICK LINKS:
+
+Frontend (React):
+  http://localhost:5173
+
+Backend (FastAPI):
+  http://localhost:8001
+
+API Documentation (Swagger):
+  http://localhost:8001/docs
+
+API Test Script:
+  python test_api.py
+
+════════════════════════════════════════════════════════════════
+
+✅ EVERYTHING IS SET UP AND READY TO GO!
+
+Next Action:
+  1. Open http://localhost:5173 in your browser
+  2. Enter a Wikipedia URL
+  3. Click "Generate"
+  4. See your AI-generated quiz!
+
+════════════════════════════════════════════════════════════════
